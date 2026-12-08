@@ -1,0 +1,47 @@
+name: Bug
+description: Quelque chose ne marche pas comme prévu
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Une faille de sécurité ? Pas ici : voir SECURITY.md (signalement privé)."
+  - type: textarea
+    id: quoi
+    attributes:
+      label: Ce qui se passe
+      description: Et ce que tu attendais à la place.
+    validations:
+      required: true
+  - type: textarea
+    id: etapes
+    attributes:
+      label: Comment le reproduire
+      placeholder: |
+        1. Ouvrir…
+        2. Cliquer sur…
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version d'Incipit
+      placeholder: "2.1.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: systeme
+    attributes:
+      label: Système
+      options: [Windows, macOS, Linux]
+    validations:
+      required: true
+  - type: input
+    id: moteur
+    attributes:
+      label: Qui écrit les cours
+      placeholder: "Claude Code, Gemini, OpenAI…"
+  - type: textarea
+    id: journal
+    attributes:
+      label: Journal ou capture d'écran
+      description: Retire toute clé API avant de coller.
