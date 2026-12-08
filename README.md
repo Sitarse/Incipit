@@ -85,6 +85,8 @@ Les cours vont dans `Documents/Cours`, ou le dossier choisi dans les réglages. 
 
 ## Le code
 
+La doc détaillée est dans [`docs/`](docs/README.md) : architecture, format `.incipit`, modèle de sécurité.
+
 - `src/app/platform.js` : ce qui change entre Windows, macOS et Linux (uv, Claude Code, PATH, arrêt des processus).
 - `src/main.js` : la fenêtre, et ce que le module attend de son hôte.
 - `src/modules/cours/` : le module tel qu'il est dans Hitodama (partie Node, panneau, lecteur, moteur Python), sans ce qui
