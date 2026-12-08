@@ -11,7 +11,7 @@
     "fetch-uv": "node scripts/fetch-uv.js",
     "dist": "node scripts/fetch-uv.js && electron-builder --publish never"
   },
-  "license": "ISC",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "devDependencies": {
     "electron": "^44.9.1",
     "electron-builder": "^26.15.3"

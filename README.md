@@ -102,3 +102,9 @@ Les cours vont dans `Documents/Cours`, ou le dossier choisi dans les réglages. 
 À la main : `INCIPIT_SMOKE=<dossier> INCIPIT_DATA=<dossier> electron .` (état et capture dans `<dossier>` ; ajouter
 `INCIPIT_SMOKE_REGLAGES=1`, `INCIPIT_SMOKE_LECTEUR=1`, `INCIPIT_SMOKE_TUTEUR=1` pour les réglages, le lecteur, et une
 question au tuteur).
+
+## Licence
+
+[PolyForm Noncommercial 1.0.0](LICENSE.md) : tu peux télécharger, utiliser, modifier et partager Incipit gratuitement pour
+un usage non commercial (perso, études, recherche, associations, écoles). Le vendre, ou s'en servir dans un but commercial,
+est interdit sans accord écrit de l'auteur.
